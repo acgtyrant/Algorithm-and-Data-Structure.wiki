@@ -9,6 +9,8 @@ Welcome to the Algorithm-and-Data-Structure wiki!
 * [Data Structure and Algorithm notes](https://www.gitbook.com/book/yuanbin/algorithm/details): 与本维基不同，可能算是有模有样的教材了，还提供英简繁版本；排版用心无比，生成众多可读格式；也有 LeetCode 解答。
 * [LeetCode题解](https://www.gitbook.com/book/siddontang/leetcode-solution/details): 如同字面上的意思，不过似乎好久没更新了。
 
-如果要说相比之下我写的代码还有什么优点的话，那就是高度吸收了 C++11 特性，御用编码风格优雅无比，性能登峰造极。
+如果要说相比之下我写的代码还有什么优点的话，那就是高度吸收了 C++11 特性，御用编程风格优雅无比，性能登峰造极。
 
 顺便一说，我觉得 LeetCode Discuss 里良莠不齐，好多 post 里不光代码风格差，文本排版还丑陋无比，我见过有人把解答代码贴成一行的。
+
+最后，我不会做那些[需要揣摩考官心意的垃圾题](https://github.com/acgtyrant/Algorithm-and-Data-Structure/wiki/%E6%95%B0%E5%AD%A6#leetcode-8)，只归档了事。
