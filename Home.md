@@ -4,6 +4,21 @@ Welcome to the Algorithm-and-Data-Structure wiki!
 
 维基重点在于分享我在数据结构与算法上的**学习轨迹与思考过程**，所以您最好不要指望它会是一本合格的算法教材，相反，应是基于学生视角上对教材（特别是 Algorithm, Part I）的补充，欢迎交流。
 
+有四个维基页面建议按以下顺序阅读，毕竟与 Algorithm, Part 1 的授课顺序比较一致：
+
+* 二分查找
+* 快速排序
+* 归并排序
+* 堆排序
+
+栈则对应于 Week 2: Stacks and Queues.
+
+链表和数学则都基本只有 LeetCode 上的题解了，毕竟 Algorithm, Part 1 不教。
+
+复数类则是陈硕老师给的一个练习，和算法与数据结构没什么关系，但「类的基本写法」还是要学会的。
+
+此外每个页面有不定的相关 LeetCode 题解，且题解顺序按解题时间递增。如果您想找某题的题解，先看看它的 tag 是什么，再到这里找对应的维基页面，后者一般会有。另外有些页面挺长的，**善用 Ctrl-F**!
+
 顺便分享下我在学习过程上所发现的好东东：
 
 * [Data Structure and Algorithm notes](https://www.gitbook.com/book/yuanbin/algorithm/details): 与本维基不同，可能算是有模有样的教材了，还提供英简繁版本；排版用心无比，生成众多可读格式；也有 LeetCode 解答。
